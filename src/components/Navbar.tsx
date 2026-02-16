@@ -6,7 +6,6 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Platform", href: "#platform" },
-  { label: "Partners", href: "#partners" },
   { label: "Vision", href: "#vision" },
   { label: "Contact", href: "#contact" },
 ];
@@ -17,8 +16,8 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-border-dark">
       <div className="mx-auto max-w-[1400px] px-6 flex items-center justify-between h-[72px]">
-        <a href="#" className="text-xl font-bold tracking-tight text-white">
-          AUTOMA
+        <a href="#" className="flex items-center">
+          <img src="/logo.svg" alt="AUTOMA" className="h-8" />
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -35,7 +34,7 @@ export default function Navbar() {
 
         <a
           href="#contact"
-          className="hidden md:inline-flex items-center justify-center h-11 px-7 text-base font-semibold text-dark bg-primary rounded-full hover:brightness-110 transition-all duration-200"
+          className="hidden md:inline-flex items-center justify-center h-10 px-6 text-sm font-semibold text-dark bg-primary rounded-full hover:brightness-110 transition-all duration-200"
         >
           Request Deck
         </a>

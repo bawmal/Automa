@@ -13,8 +13,8 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 gap-12">
           {/* Logo & tagline */}
           <div>
-            <a href="#" className="text-2xl font-bold text-white tracking-tight">
-              AUTOMA
+            <a href="#" className="flex items-center">
+              <img src="/logo.svg" alt="AUTOMA" className="h-7" />
             </a>
             <p className="text-base text-text-secondary mt-4 leading-relaxed max-w-xs">
               Africa&apos;s autonomous vehicle fleet platform. Deploying and

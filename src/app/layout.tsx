@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "AUTOMA — Africa's Autonomous Vehicle Fleet Platform",
   description:
     "We deploy and operate autonomous vehicles across airports, campuses, and logistics hubs in Africa.",
+  icons: {
+    icon: "/favicon.svg",
+  },
   openGraph: {
     title: "AUTOMA — Africa's Autonomous Vehicle Fleet Platform",
     description:
